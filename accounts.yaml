@@ -1,0 +1,12 @@
+units:
+  - "production"
+  - "labs"
+
+accounts:
+  labs:
+    env:
+      domains: "labs.giustech.com"
+      email: "giustech.labs@outlook.com"
+      unit: "ou-l9ue-n8anoynq"
+      vpc_id: "vpc-072a41024fa0f469f"
+      ssh-key-pair: "ecs-key"
